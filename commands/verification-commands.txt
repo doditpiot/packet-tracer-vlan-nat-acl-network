@@ -1,0 +1,55 @@
+Packet Tracer verification commands
+Author: HAMAILI Ahmed-Imad
+
+ROUTER0 / ROUTER1
+-----------------
+enable
+show running-config
+show ip interface brief
+show ip route
+show access-lists
+show ip nat translations
+show ip nat statistics
+show protocols
+show interfaces
+
+ROUTER0 - focused checks
+------------------------
+show running-config | section interface
+show running-config | include ip nat
+show running-config | include access-list
+show running-config | include ip access-group
+show access-lists
+show ip nat translations
+show ip nat statistics
+show ip route
+
+SWITCH1
+-------
+enable
+show running-config
+show vlan brief
+show interfaces trunk
+show interfaces status
+show mac address-table
+
+SWITCH1 - focused port checks
+-----------------------------
+show running-config interface fa0/1
+show running-config interface fa0/2
+show running-config interface fa0/3
+show running-config interface fa0/4
+show running-config interface fa0/7
+
+END HOST TESTS
+--------------
+ipconfig
+ping 192.168.1.254
+ping 192.168.1.190
+ping 192.168.1.63
+ping 202.15.13.4
+
+HTTP TESTS
+----------
+http://192.168.1.2
+http://202.15.13.4

@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Packet Tracer temporary files
+*.pkz
+*.tmp
+*.log
+
+# Local notes
+notes.local.md
